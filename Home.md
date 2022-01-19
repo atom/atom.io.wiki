@@ -1,1 +1,1 @@
-Welcome to the atom.io wiki!
+Hello @atom, please disable this wiki. It was created for absolutely no reason.
